@@ -21,7 +21,7 @@ services:
     init: true
 
   redis:
-    image: redis:8.10.3-alpine
+    image: redis:8.12.0-alpine
     env_file: env/${PONG3D_ENV:-dev}/redis.env
     command: ["sh", "-c", "exec redis-server --requirepass \"$$REDIS_PASSWORD\""]
     healthcheck:
