@@ -5,8 +5,8 @@ description = "Browser and websocket end-to-end tests against a running pong3D s
 requires-python = ">=3.12,<3.13"
 dependencies = [
     # The browser build follows this version: `uv run playwright install chromium`.
-    "playwright==1.65.2",
-    "pyotp==2.12.0",
+    "playwright==1.66.1",
+    "pyotp==2.12.5",
     "pytest==9.2.0",
     "pytest-playwright==0.10.0",
     "requests>=2.34,<3",
