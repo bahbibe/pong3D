@@ -52,7 +52,7 @@ services:
 
   adminer:
     profiles: [tools]  # make tools; dev only
-    image: adminer:6.3.0
+    image: adminer:6.3.2
     ports:
       - "127.0.0.1:8080:8080"
     environment:
