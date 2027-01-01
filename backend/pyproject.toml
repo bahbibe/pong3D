@@ -16,11 +16,11 @@ dependencies = [
     # OpenAPI schema (docs/openapi.yaml, make openapi).
     "drf-spectacular==0.30.0",
     "pillow==13.0.0",
-    "psycopg[binary]==3.3.9",
+    "psycopg[binary]==3.3.11",
     "PyJWT==2.15.1",
     "pyOpenSSL==26.4.0",
-    "pyotp==2.12.0",
-    "qrcode==8.2",
+    "pyotp==2.12.5",
+    "qrcode==8.3.1",
     "redis>=8.1,<9",
     "requests>=2.32.3,<3",
     "service-identity==26.1.0",
@@ -34,7 +34,7 @@ dev = [
 ]
 # CI only: `uv sync --no-dev --group test`.
 test = [
-    "coverage==7.17.5",
+    "coverage==7.18.0",
 ]
 
 [tool.uv]
