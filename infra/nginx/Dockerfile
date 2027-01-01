@@ -1,6 +1,6 @@
 # Build context: the repo root (see compose.yaml). Only the files listed in
 # Dockerfile.dockerignore are sent: this folder and the frontend.
-FROM nginx:1.31.9-alpine
+FROM nginx:1.31.11-alpine
 
 # Self-signed certificate: dev (https://localhost:1337) and the prod fallback
 # until Let's Encrypt issued one.
