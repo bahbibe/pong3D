@@ -21,7 +21,7 @@ services:
     init: true
 
   redis:
-    image: redis:8.10.3-alpine
+    image: redis:8.12.2-alpine
     env_file: env/${PONG3D_ENV:-dev}/redis.env
     command: ["sh", "-c", "exec redis-server --requirepass \"$$REDIS_PASSWORD\""]
     healthcheck:
@@ -81,7 +81,7 @@ services:
 
   prometheus:
     profiles: [tools]  # make tools
-    image: prom/prometheus:v3.16.0
+    image: prom/prometheus:v3.17.0
     volumes:
       - ./infra/prometheus/:/etc/prometheus/:ro
     command:
@@ -91,7 +91,7 @@ services:
 
   grafana:
     profiles: [tools]  # make tools
-    image: grafana/grafana:13.3.1
+    image: grafana/grafana:13.4.1
     env_file: env/${PONG3D_ENV:-dev}/grafana.env
     ports:
       # Local only. On a server: ssh -L 3000:127.0.0.1:3000 <server>

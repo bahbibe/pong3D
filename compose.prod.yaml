@@ -34,7 +34,7 @@ services:
       - certbot-www:/var/www/certbot:ro
 
   certbot:
-    image: certbot/certbot:v5.10.0
+    image: certbot/certbot:v5.12.1
     # Renewal loop (certbot only renews certificates close to expiry). The
     # first certificate comes from `make cert`; nginx reloads every 6 h.
     entrypoint:
